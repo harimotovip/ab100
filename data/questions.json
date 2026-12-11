@@ -164,10 +164,10 @@
           "Success by Design"
         ],
         "options_ja": [
-          "适用于 Microsoft Power Platform 的 ALM 加速器",
-          "适用于 Azure 的 Microsoft 云采用框架",
-          "Microsoft Power Platform 架构完善的框架",
-          "设计成功"
+          "ALM Accelerator for Microsoft Power Platform",
+          "Microsoft Cloud Adoption Framework for Azure",
+          "Microsoft Power Platform Well-Architected Framework",
+          "Success by Design"
         ],
         "answer": "the ALM Accelerator for Microsoft Power Platform"
       },
@@ -182,10 +182,10 @@
           "Success by Design"
         ],
         "options_ja": [
-          "适用于 Microsoft Power Platform 的 ALM 加速器",
-          "适用于 Azure 的 Microsoft 云采用框架",
-          "Microsoft Power Platform 架构完善的框架",
-          "设计成功"
+          "ALM Accelerator for Microsoft Power Platform",
+          "Microsoft Cloud Adoption Framework for Azure",
+          "Microsoft Power Platform Well-Architected Framework",
+          "Success by Design"
         ],
         "answer": "Microsoft Power Platform Well-Architected framework"
       }
@@ -213,12 +213,12 @@
       {
         "key": "A",
         "text_en": "Microsoft Cloud Adoption Framework for Azure",
-        "text_ja": "适用于 Azure 的 Microsoft 云采用框架"
+        "text_ja": "Microsoft Cloud Adoption Framework for Azure"
       },
       {
         "key": "B",
         "text_en": "Success by Design",
-        "text_ja": "设计成功"
+        "text_ja": "Success by Design"
       },
       {
         "key": "C",
@@ -488,11 +488,11 @@
     "drag_actions": [
       {
         "text_en": "Azure Language in Foundry Tools",
-        "text_ja": "Foundry 工具中的 Azure 语言"
+        "text_ja": "Azure Language in Foundry Tools"
       },
       {
         "text_en": "Azure OpenAI",
-        "text_ja": "Azure 开放人工智能"
+        "text_ja": "Azure OpenAI"
       },
       {
         "text_en": "Conversational language understanding (CLU)",
@@ -535,7 +535,7 @@
       {
         "key": "A",
         "text_en": "Microsoft Dataverse",
-        "text_ja": "微软数据宇宙"
+        "text_ja": "Microsoft Dataverse"
       },
       {
         "key": "B",
@@ -1534,7 +1534,7 @@
       {
         "key": "A",
         "text_en": "Microsoft Dataverse",
-        "text_ja": "微软数据宇宙"
+        "text_ja": "Microsoft Dataverse"
       },
       {
         "key": "B",
@@ -2863,7 +2863,7 @@
       {
         "key": "B",
         "text_en": "Success by Design",
-        "text_ja": "设计成功"
+        "text_ja": "Success by Design"
       },
       {
         "key": "C",
@@ -2873,7 +2873,7 @@
       {
         "key": "D",
         "text_en": "Microsoft Cloud Adoption Framework for Azure",
-        "text_ja": "适用于 Azure 的 Microsoft 云采用框架"
+        "text_ja": "Microsoft Cloud Adoption Framework for Azure"
       }
     ],
     "dump_answer": "C",
@@ -3107,10 +3107,10 @@
           "Microsoft Copilot Studio"
         ],
         "options_ja": [
-          "微软代工厂",
+          "Microsoft Foundry厂",
           "Azure 逻辑应用",
-          "Power Apps 中的副驾驶",
-          "微软副驾驶工作室"
+          "Power Apps 中的Copilot",
+          "Microsoft Copilot Studio"
         ],
         "answer": "Microsoft Copilot Studio"
       },
@@ -3125,10 +3125,10 @@
           "Microsoft Copilot Studio"
         ],
         "options_ja": [
-          "微软代工厂",
+          "Microsoft Foundry厂",
           "Azure 逻辑应用",
-          "Power Apps 中的副驾驶",
-          "微软副驾驶工作室"
+          "Power Apps 中的Copilot",
+          "Microsoft Copilot Studio"
         ],
         "answer": "Microsoft Copilot Studio"
       }
@@ -3394,9 +3394,9 @@
         ],
         "options_ja": [
           "Microsoft Foundry 中心",
-          "Azure OpenAI 铸造厂",
-          "微软副驾驶工作室",
-          "微软数据宇宙"
+          "Azure OpenAI Foundry",
+          "Microsoft Copilot Studio",
+          "Microsoft Dataverse"
         ],
         "answer": "Azure OpenAI Foundry"
       },
@@ -3414,8 +3414,8 @@
         "options_ja": [
           "AI Builder 预构建模型",
           "AI Builder 预建提示",
-          "Azure 开放人工智能",
-          "GitHub 副驾驶",
+          "Azure OpenAI",
+          "GitHub Copilot",
           "Power Automate 中的 Microsoft Copilot"
         ],
         "answer": "An AI Builder prebuilt model"
@@ -3548,7 +3548,7 @@
         ],
         "options_ja": [
           "代理管理",
-          "副驾驶的人工智能总结",
+          "Copilot的人工智能总结",
           "账户调节代理",
           "供应商沟通代理"
         ],
@@ -4902,12 +4902,12 @@
       {
         "key": "B",
         "text_en": "Microsoft Cloud Adoption Framework for Azure",
-        "text_ja": "适用于 Azure 的 Microsoft 云采用框架"
+        "text_ja": "Microsoft Cloud Adoption Framework for Azure"
       },
       {
         "key": "C",
         "text_en": "Success by Design",
-        "text_ja": "设计成功"
+        "text_ja": "Success by Design"
       },
       {
         "key": "D",
@@ -5070,7 +5070,7 @@
       {
         "key": "B",
         "text_en": "Copilot email assist",
-        "text_ja": "副驾驶电子邮件协助"
+        "text_ja": "Copilot电子邮件协助"
       },
       {
         "key": "C",
@@ -5235,9 +5235,9 @@
           "the Power Platform admin center"
         ],
         "options_ja": [
-          "微软代工厂",
+          "Microsoft Foundry厂",
           "Dynamics 365 销售",
-          "微软副驾驶工作室",
+          "Microsoft Copilot Studio",
           "Power Platform 管理中心"
         ],
         "answer": "Microsoft Copilot Studio"
@@ -5399,7 +5399,7 @@
     "note_en": "",
     "note_ja": "",
     "question_en": "A company uses Microsoft Dynamics 365 Finance to manage accounts payable.\nYou are designing an AI invoice processing solution.\nYou need to recommend the prerequisites to configure a prebuilt copilot for accounts payable.\nWhat should you recommend?",
-    "question_ja": "一家公司使用 Microsoft Dynamics 365 Finance 来管理应付账款。\n您正在设计 AI 发票处理解决方案。\n您需要推荐配置预置应付账款副驾驶的先决条件。\n你应该推荐什么？",
+    "question_ja": "一家公司使用 Microsoft Dynamics 365 Finance 来管理应付账款。\n您正在设计 AI 发票处理解决方案。\n您需要推荐配置预置应付账款Copilot的先决条件。\n你应该推荐什么？",
     "options": [
       {
         "key": "A",
@@ -5517,12 +5517,12 @@
       {
         "key": "A",
         "text_en": "Microsoft Foundry",
-        "text_ja": "微软代工厂"
+        "text_ja": "Microsoft Foundry厂"
       },
       {
         "key": "B",
         "text_en": "Microsoft Copilot Studio",
-        "text_ja": "微软副驾驶工作室"
+        "text_ja": "Microsoft Copilot Studio"
       },
       {
         "key": "C",
@@ -5680,7 +5680,7 @@
           "Workload insights with Copilot"
         ],
         "options_ja": [
-          "副驾驶的人工智能总结",
+          "Copilot的人工智能总结",
           "需求规划的生成洞察",
           "客户信用和收款工作区",
           "通过 Copilot 洞察工作负载"
@@ -5905,7 +5905,7 @@
       },
       {
         "text_en": "Azure Language in Foundry Tools",
-        "text_ja": "Foundry 工具中的 Azure 语言"
+        "text_ja": "Azure Language in Foundry Tools"
       },
       {
         "text_en": "Azure AI Speech",
@@ -5963,7 +5963,7 @@
       {
         "key": "D",
         "text_en": "Copilot skills",
-        "text_ja": "副驾驶技能"
+        "text_ja": "Copilot技能"
       }
     ],
     "dump_answer": "C",
@@ -7131,12 +7131,12 @@
       {
         "key": "A",
         "text_en": "Copilot Service workspace",
-        "text_ja": "副驾驶服务工作区"
+        "text_ja": "Copilot服务工作区"
       },
       {
         "key": "B",
         "text_en": "Copilot in Outlook",
-        "text_ja": "Outlook 中的副驾驶"
+        "text_ja": "Outlook 中的Copilot"
       },
       {
         "key": "C",
@@ -7146,12 +7146,12 @@
       {
         "key": "D",
         "text_en": "Copilot in Customer Service",
-        "text_ja": "客户服务副驾驶"
+        "text_ja": "客户服务Copilot"
       },
       {
         "key": "E",
         "text_en": "Copilot in Field Service",
-        "text_ja": "现场服务副驾驶"
+        "text_ja": "现场服务Copilot"
       },
       {
         "key": "F",
@@ -7255,7 +7255,7 @@
       {
         "key": "D",
         "text_en": "Microsoft Copilot Studio",
-        "text_ja": "微软副驾驶工作室"
+        "text_ja": "Microsoft Copilot Studio"
       }
     ],
     "dump_answer": "B",
@@ -7576,12 +7576,12 @@
       {
         "key": "B",
         "text_en": "Copilot Studio",
-        "text_ja": "副驾驶工作室"
+        "text_ja": "Copilot Studio"
       },
       {
         "key": "C",
         "text_en": "Lifecycle Services (LCS)",
-        "text_ja": "生命周期服务 (LCS)"
+        "text_ja": "Lifecycle Services (LCS)"
       },
       {
         "key": "D",
@@ -8254,7 +8254,7 @@
       {
         "key": "A",
         "text_en": "Foundry Agent Service",
-        "text_ja": "代工服务"
+        "text_ja": "Foundry服务"
       },
       {
         "key": "B",
@@ -8264,12 +8264,12 @@
       {
         "key": "C",
         "text_en": "the Foundry SDK",
-        "text_ja": "代工厂 SDK"
+        "text_ja": "Foundry厂 SDK"
       },
       {
         "key": "D",
         "text_en": "Microsoft Copilot Studio",
-        "text_ja": "微软副驾驶工作室"
+        "text_ja": "Microsoft Copilot Studio"
       },
       {
         "key": "E",
@@ -8624,10 +8624,10 @@
           "Microsoft Copilot Studio"
         ],
         "options_ja": [
-          "微软代工厂",
+          "Microsoft Foundry厂",
           "Azure 资源监视器 (ARM)",
           "Dynamics 365 销售",
-          "微软副驾驶工作室"
+          "Microsoft Copilot Studio"
         ],
         "answer": "Microsoft Foundry"
       },
@@ -9541,7 +9541,7 @@
       {
         "box_id": 1,
         "title_en": "Copilot Studio:",
-        "title_ja": "副驾驶工作室：",
+        "title_ja": "Copilot Studio：",
         "options": [
           "Export from the source code repository and import to the target environment.",
           "Use a Bicep file.",
@@ -9557,7 +9557,7 @@
       {
         "box_id": 2,
         "title_en": "Microsoft Foundry:",
-        "title_ja": "微软代工厂：",
+        "title_ja": "Microsoft Foundry厂：",
         "options": [
           "Use a Bicep file.",
           "Use a Microsoft Power Platform deployment pipeline.",
@@ -10143,7 +10143,7 @@
       },
       {
         "text_en": "Copilot Studio",
-        "text_ja": "副驾驶工作室"
+        "text_ja": "Copilot Studio"
       },
       {
         "text_en": "Log Analytics",
@@ -11767,7 +11767,7 @@
       {
         "key": "C",
         "text_en": "Use Observability in Foundry Control Plane with evaluation and drift monitoring.",
-        "text_ja": "使用铸造控制平面中的可观测性进行评估和漂移监控。"
+        "text_ja": "使用Foundry控制平面中的可观测性进行评估和漂移监控。"
       },
       {
         "key": "D",
@@ -12691,7 +12691,7 @@
       },
       {
         "text_en": "Copilot Studio",
-        "text_ja": "副驾驶工作室"
+        "text_ja": "Copilot Studio"
       },
       {
         "text_en": "Microsoft Purview",
@@ -12731,7 +12731,7 @@
       {
         "key": "B",
         "text_en": "Microsoft Foundry Tools",
-        "text_ja": "微软铸造工具"
+        "text_ja": "微软Foundry工具"
       },
       {
         "key": "C",
@@ -13189,7 +13189,7 @@
       {
         "key": "A",
         "text_en": "Lifecycle Services (LCS)",
-        "text_ja": "生命周期服务 (LCS)"
+        "text_ja": "Lifecycle Services (LCS)"
       },
       {
         "key": "B",

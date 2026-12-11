@@ -1,5 +1,5 @@
-// Service Worker for AB-100 Offline Quiz Tool - v6 (Translate Hotspot boxes, Drag-Drop items, and fix Case Study 【设问】 split)
-const CACHE_NAME = 'ab100-cache-v6';
+// Service Worker for AB-100 Offline Quiz Tool - v7 (Normalize Microsoft official product names in Chinese translations)
+const CACHE_NAME = 'ab100-cache-v7';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
