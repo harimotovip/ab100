@@ -16,7 +16,7 @@ const STORAGE_KEYS = {
 class StorageManager {
   constructor() {
     this.settings = this.load(STORAGE_KEYS.SETTINGS, {
-      language: 'en', // 'ja' | 'en' | 'bilingual'
+      language: 'bilingual', // 'ja' (zh) | 'en' | 'bilingual'
       theme: 'light',  // 'light' | 'dark'
       autoNext: false
     });
