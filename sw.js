@@ -1,5 +1,5 @@
-// Service Worker for AB-100 Offline Quiz Tool - v1
-const CACHE_NAME = 'ab100-cache-v1';
+// Service Worker for AB-100 Offline Quiz Tool - v2 (Clean Case Study summaries, fix multi_choice & hotspot answers)
+const CACHE_NAME = 'ab100-cache-v2';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',

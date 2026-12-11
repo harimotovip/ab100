@@ -411,9 +411,15 @@ class MB500App {
     const cs = q.case_summary || {};
     let summaryHtml = '';
     if (this.language === 'en') {
-      summaryHtml = `<div class="cs-summary-text">${this.escapeHtml(cs.en || '')}</div>`;
+      summaryHtml = `
+        ${cs.zh ? `<div class="cs-summary-text">${this.escapeHtml(cs.zh)}</div>` : ''}
+        ${cs.en ? `<div class="cs-summary-sub">${this.escapeHtml(cs.en)}</div>` : ''}
+      `;
     } else if (this.language === 'ja') {
-      summaryHtml = `<div class="cs-summary-text">${this.escapeHtml(cs.ja || cs.zh || '')}</div>`;
+      summaryHtml = `
+        <div class="cs-summary-text">${this.escapeHtml(cs.zh || cs.ja || '')}</div>
+        ${cs.ja ? `<div class="cs-summary-sub">${this.escapeHtml(cs.ja)}</div>` : ''}
+      `;
     } else {
       summaryHtml = `
         <div class="cs-summary-text">${this.escapeHtml(cs.zh || '')}</div>
@@ -427,7 +433,7 @@ class MB500App {
     const jaBody = jaIdx >= 0 ? jaFull.slice(0, jaIdx).trim() : jaFull;
     const jaPrompt = jaIdx >= 0 ? jaFull.slice(jaIdx).trim() : '';
 
-    // Split question_en at last 'You need to' or after Issues bullets
+    // Split question_en at last 'You need to' or final Which/What/How question sentence
     const enFull = q.question_en || '';
     const issuesIdx = enFull.indexOf('Issues -');
     let enSplit = -1;
@@ -445,6 +451,9 @@ class MB500App {
         offset += line.length + 1;
       }
     }
+    if (enSplit < 0) enSplit = enFull.lastIndexOf('\nWhich ');
+    if (enSplit < 0) enSplit = enFull.lastIndexOf('\nWhat ');
+    if (enSplit < 0) enSplit = enFull.lastIndexOf('\nHow ');
     if (enSplit < 0) enSplit = enFull.lastIndexOf('You need to');
     const enBody = enSplit > 0 ? enFull.slice(0, enSplit).trim() : enFull;
     const enPrompt = enSplit > 0 ? enFull.slice(enSplit).trim() : '';
