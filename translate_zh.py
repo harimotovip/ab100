@@ -72,6 +72,17 @@ def translate_question(q):
     for opt in q.get("options") or []:
         opt["text_ja"] = tr(opt.get("text_en") or "")
 
+    for box in q.get("hotspot_boxes") or []:
+        box["title_ja"] = tr(box.get("title_en") or "")
+        box["options_ja"] = [tr(o) for o in (box.get("options") or [])]
+
+    for act in q.get("drag_actions") or []:
+        act["text_ja"] = tr(act.get("text_en") or "")
+
+    for slot in q.get("drag_slots") or []:
+        if slot.get("label_en"):
+            slot["label_ja"] = tr(slot["label_en"])
+
     return q["id"]
 
 

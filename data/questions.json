@@ -156,7 +156,7 @@
       {
         "box_id": 1,
         "title_en": "For Microsoft Copilot Studio best practices:",
-        "title_ja": "For Microsoft Copilot Studio best practices:",
+        "title_ja": "对于 Microsoft Copilot Studio 最佳实践：",
         "options": [
           "the ALM Accelerator for Microsoft Power Platform",
           "Microsoft Cloud Adoption Framework for Azure",
@@ -164,17 +164,17 @@
           "Success by Design"
         ],
         "options_ja": [
-          "the ALM Accelerator for Microsoft Power Platform",
-          "Microsoft Cloud Adoption Framework for Azure",
-          "Microsoft Power Platform Well-Architected framework",
-          "Success by Design"
+          "适用于 Microsoft Power Platform 的 ALM 加速器",
+          "适用于 Azure 的 Microsoft 云采用框架",
+          "Microsoft Power Platform 架构完善的框架",
+          "设计成功"
         ],
         "answer": "the ALM Accelerator for Microsoft Power Platform"
       },
       {
         "box_id": 2,
         "title_en": "For conversational user experiences:",
-        "title_ja": "For conversational user experiences:",
+        "title_ja": "对于对话式用户体验：",
         "options": [
           "the ALM Accelerator for Microsoft Power Platform",
           "Microsoft Cloud Adoption Framework for Azure",
@@ -182,10 +182,10 @@
           "Success by Design"
         ],
         "options_ja": [
-          "the ALM Accelerator for Microsoft Power Platform",
-          "Microsoft Cloud Adoption Framework for Azure",
-          "Microsoft Power Platform Well-Architected framework",
-          "Success by Design"
+          "适用于 Microsoft Power Platform 的 ALM 加速器",
+          "适用于 Azure 的 Microsoft 云采用框架",
+          "Microsoft Power Platform 架构完善的框架",
+          "设计成功"
         ],
         "answer": "Microsoft Power Platform Well-Architected framework"
       }
@@ -488,35 +488,35 @@
     "drag_actions": [
       {
         "text_en": "Azure Language in Foundry Tools",
-        "text_ja": "Azure Language in Foundry Tools"
+        "text_ja": "Foundry 工具中的 Azure 语言"
       },
       {
         "text_en": "Azure OpenAI",
-        "text_ja": "Azure OpenAI"
+        "text_ja": "Azure 开放人工智能"
       },
       {
         "text_en": "Conversational language understanding (CLU)",
-        "text_ja": "Conversational language understanding (CLU)"
+        "text_ja": "会话语言理解（CLU）"
       },
       {
         "text_en": "Natural language understanding (NLU)",
-        "text_ja": "Natural language understanding (NLU)"
+        "text_ja": "自然语言理解（NLU）"
       },
       {
         "text_en": "Natural language understanding + (NLU+)",
-        "text_ja": "Natural language understanding + (NLU+)"
+        "text_ja": "自然语言理解+（NLU+）"
       }
     ],
     "drag_slots": [
       {
         "index": 1,
         "label_en": "Agent 1:",
-        "label_ja": "Agent 1:"
+        "label_ja": "代理人1："
       },
       {
         "index": 2,
         "label_en": "Agent2:",
-        "label_ja": "Agent2:"
+        "label_ja": "代理2："
       }
     ]
   },
@@ -982,32 +982,32 @@
       {
         "box_id": 1,
         "title_en": "Ensure consistent AI responses:",
-        "title_ja": "Ensure consistent AI responses:",
+        "title_ja": "确保一致的 AI 响应：",
         "options": [
           "Delegate department-specific prompt templates.",
           "Define standardized prompt templates.",
           "Maintain a prompt history."
         ],
         "options_ja": [
-          "Delegate department-specific prompt templates.",
-          "Define standardized prompt templates.",
-          "Maintain a prompt history."
+          "代表部门特定的提示模板。",
+          "定义标准化提示模板。",
+          "保持及时的历史记录。"
         ],
         "answer": "Define standardized prompt templates."
       },
       {
         "box_id": 2,
         "title_en": "Support governance and version control:",
-        "title_ja": "Support governance and version control:",
+        "title_ja": "支持治理和版本控制：",
         "options": [
           "Define standardized prompt templates.",
           "Store prompts in a Git repository.",
           "Categorize prompts by business function."
         ],
         "options_ja": [
-          "Define standardized prompt templates.",
-          "Store prompts in a Git repository.",
-          "Categorize prompts by business function."
+          "定义标准化提示模板。",
+          "将提示存储在 Git 存储库中。",
+          "按业务功能对提示进行分类。"
         ],
         "answer": "Store prompts in a Git repository."
       }
@@ -1081,31 +1081,31 @@
     "drag_actions": [
       {
         "text_en": "Add a grounding data source.",
-        "text_ja": "Add a grounding data source."
+        "text_ja": "添加接地数据源。"
       },
       {
         "text_en": "Add a prebuilt connector.",
-        "text_ja": "Add a prebuilt connector."
+        "text_ja": "添加预建连接器。"
       },
       {
         "text_en": "Move to a multi-agent architecture.",
-        "text_ja": "Move to a multi-agent architecture."
+        "text_ja": "转向多代理架构。"
       },
       {
         "text_en": "Upgrade to a larger generative AI model.",
-        "text_ja": "Upgrade to a larger generative AI model."
+        "text_ja": "升级到更大的生成式人工智能模型。"
       }
     ],
     "drag_slots": [
       {
         "index": 1,
         "label_en": "To improve performance:",
-        "label_ja": "To improve performance:"
+        "label_ja": "为了提高性能："
       },
       {
         "index": 2,
         "label_en": "To improve accuracy:",
-        "label_ja": "To improve accuracy:"
+        "label_ja": "为了提高准确性："
       }
     ]
   },
@@ -1783,35 +1783,35 @@
     "drag_actions": [
       {
         "text_en": "Drift",
-        "text_ja": "Drift"
+        "text_ja": "漂移"
       },
       {
         "text_en": "Exploratory",
-        "text_ja": "Exploratory"
+        "text_ja": "探索性"
       },
       {
         "text_en": "Integration",
-        "text_ja": "Integration"
+        "text_ja": "一体化"
       },
       {
         "text_en": "Performance",
-        "text_ja": "Performance"
+        "text_ja": "表现"
       },
       {
         "text_en": "User acceptance",
-        "text_ja": "User acceptance"
+        "text_ja": "用户接受度"
       }
     ],
     "drag_slots": [
       {
         "index": 1,
         "label_en": "Properly exchanges data between the Dynamics 365 apps",
-        "label_ja": "Properly exchanges data between the Dynamics 365 apps"
+        "label_ja": "在 Dynamics 365 应用程序之间正确交换数据"
       },
       {
         "index": 2,
         "label_en": "Aligns with defined user workflows and business processes",
-        "label_ja": "Aligns with defined user workflows and business processes"
+        "label_ja": "与定义的用户工作流程和业务流程保持一致"
       }
     ]
   },
@@ -1951,32 +1951,32 @@
       {
         "box_id": 1,
         "title_en": "A prompt that has instructions to \"help the customer as best you can\":",
-        "title_ja": "A prompt that has instructions to \"help the customer as best you can\":",
+        "title_ja": "包含“尽最大努力帮助客户”说明的提示：",
         "options": [
           "Add filler words to make the prompt sound more natural and conversational.",
           "Keep the prompt vague to enable model flexibility.",
           "Rewrite the prompt with clear and task-specific instructions."
         ],
         "options_ja": [
-          "Add filler words to make the prompt sound more natural and conversational.",
-          "Keep the prompt vague to enable model flexibility.",
-          "Rewrite the prompt with clear and task-specific instructions."
+          "添加填充词以使提示听起来更自然、更具对话性。",
+          "保持提示模糊以实现模型灵活性。",
+          "使用清晰且针对特定任务的说明重写提示。"
         ],
         "answer": "Rewrite the prompt with clear and task-specific instructions."
       },
       {
         "box_id": 2,
         "title_en": "A prompt that helps retrieve product information from a knowledge base:",
-        "title_ja": "A prompt that helps retrieve product information from a knowledge base:",
+        "title_ja": "帮助从知识库检索产品信息的提示：",
         "options": [
           "Add several open-ended questions to give the model broader context.",
           "Use responses with only reference sources and limit the response scoas",
           "Remove the knowledge source so that the model responds freely with general product information."
         ],
         "options_ja": [
-          "Add several open-ended questions to give the model broader context.",
-          "Use responses with only reference sources and limit the response scoas",
-          "Remove the knowledge source so that the model responds freely with general product information."
+          "添加几个开放式问题，为模型提供更广泛的背景。",
+          "仅使用参考来源的响应并限制响应 scoas",
+          "删除知识源，以便模型可以自由响应一般产品信息。"
         ],
         "answer": "Use responses with only reference sources and limit the response scoas"
       }
@@ -2035,32 +2035,32 @@
       {
         "box_id": 1,
         "title_en": "Prompt validation techniques:",
-        "title_ja": "Prompt validation techniques:",
+        "title_ja": "提示验证技术：",
         "options": [
           "Exclude domain-specific terminology from the prompts.",
           "Use prompts that have varied phrasing.",
           "Use only simple, one-word prompts."
         ],
         "options_ja": [
-          "Exclude domain-specific terminology from the prompts.",
-          "Use prompts that have varied phrasing.",
-          "Use only simple, one-word prompts."
+          "从提示中排除特定于领域的术语。",
+          "使用具有不同措辞的提示。",
+          "仅使用简单的单字提示。"
         ],
         "answer": "Use prompts that have varied phrasing."
       },
       {
         "box_id": 2,
         "title_en": "Metrics:",
-        "title_ja": "Metrics:",
+        "title_ja": "指标：",
         "options": [
           "The number of words generated per response",
           "Response relevance and accuracy",
           "The response generation time"
         ],
         "options_ja": [
-          "The number of words generated per response",
-          "Response relevance and accuracy",
-          "The response generation time"
+          "每个响应生成的单词数",
+          "响应的相关性和准确性",
+          "响应生成时间"
         ],
         "answer": "Response relevance and accuracy"
       }
@@ -2720,27 +2720,27 @@
     "drag_actions": [
       {
         "text_en": "Autonomous",
-        "text_ja": "Autonomous"
+        "text_ja": "自主"
       },
       {
         "text_en": "Prompt-and-response",
-        "text_ja": "Prompt-and-response"
+        "text_ja": "及时响应"
       },
       {
         "text_en": "Task",
-        "text_ja": "Task"
+        "text_ja": "任务"
       }
     ],
     "drag_slots": [
       {
         "index": 1,
         "label_en": "Orchestrate the sales order fulfillment and shipping:",
-        "label_ja": "Orchestrate the sales order fulfillment and shipping:"
+        "label_ja": "协调销售订单履行和运输："
       },
       {
         "index": 2,
         "label_en": "Analyze historical data and trends:",
-        "label_ja": "Analyze historical data and trends:"
+        "label_ja": "分析历史数据和趋势："
       }
     ]
   },
@@ -3099,7 +3099,7 @@
       {
         "box_id": 1,
         "title_en": "Agent1:",
-        "title_ja": "Agent1:",
+        "title_ja": "代理人1：",
         "options": [
           "Microsoft Foundry",
           "Azure Logic Apps",
@@ -3107,17 +3107,17 @@
           "Microsoft Copilot Studio"
         ],
         "options_ja": [
-          "Microsoft Foundry",
-          "Azure Logic Apps",
-          "Copilot in Power Apps",
-          "Microsoft Copilot Studio"
+          "微软代工厂",
+          "Azure 逻辑应用",
+          "Power Apps 中的副驾驶",
+          "微软副驾驶工作室"
         ],
         "answer": "Microsoft Copilot Studio"
       },
       {
         "box_id": 2,
         "title_en": "Agent2:",
-        "title_ja": "Agent2:",
+        "title_ja": "代理2：",
         "options": [
           "Microsoft Foundry",
           "Azure Logic Apps",
@@ -3125,10 +3125,10 @@
           "Microsoft Copilot Studio"
         ],
         "options_ja": [
-          "Microsoft Foundry",
-          "Azure Logic Apps",
-          "Copilot in Power Apps",
-          "Microsoft Copilot Studio"
+          "微软代工厂",
+          "Azure 逻辑应用",
+          "Power Apps 中的副驾驶",
+          "微软副驾驶工作室"
         ],
         "answer": "Microsoft Copilot Studio"
       }
@@ -3385,7 +3385,7 @@
       {
         "box_id": 1,
         "title_en": "Use a centralized workspace:",
-        "title_ja": "Use a centralized workspace:",
+        "title_ja": "使用集中式工作空间：",
         "options": [
           "An Microsoft Foundry hub",
           "Azure OpenAI Foundry",
@@ -3393,17 +3393,17 @@
           "Microsoft Dataverse"
         ],
         "options_ja": [
-          "An Microsoft Foundry hub",
-          "Azure OpenAI Foundry",
-          "Microsoft Copilot Studio",
-          "Microsoft Dataverse"
+          "Microsoft Foundry 中心",
+          "Azure OpenAI 铸造厂",
+          "微软副驾驶工作室",
+          "微软数据宇宙"
         ],
         "answer": "Azure OpenAI Foundry"
       },
       {
         "box_id": 2,
         "title_en": "Generate short overviews:",
-        "title_ja": "Generate short overviews:",
+        "title_ja": "生成简短的概述：",
         "options": [
           "An AI Builder prebuilt model",
           "An AI Builder prebuilt prompt",
@@ -3412,11 +3412,11 @@
           "Microsoft Copilot in Power Automate"
         ],
         "options_ja": [
-          "An AI Builder prebuilt model",
-          "An AI Builder prebuilt prompt",
-          "Azure OpenAI",
-          "GitHub Copilot",
-          "Microsoft Copilot in Power Automate"
+          "AI Builder 预构建模型",
+          "AI Builder 预建提示",
+          "Azure 开放人工智能",
+          "GitHub 副驾驶",
+          "Power Automate 中的 Microsoft Copilot"
         ],
         "answer": "An AI Builder prebuilt model"
       }
@@ -3539,7 +3539,7 @@
       {
         "box_id": 1,
         "title_en": "Help identify vendor overdue invoices and outstanding balances:",
-        "title_ja": "Help identify vendor overdue invoices and outstanding balances:",
+        "title_ja": "帮助识别供应商逾期发票和未清余额：",
         "options": [
           "Agent management",
           "AI Summaries with Copilot",
@@ -3547,17 +3547,17 @@
           "The Supplier Communication agent"
         ],
         "options_ja": [
-          "Agent management",
-          "AI Summaries with Copilot",
-          "The Account Reconciliation agent",
-          "The Supplier Communication agent"
+          "代理管理",
+          "副驾驶的人工智能总结",
+          "账户调节代理",
+          "供应商沟通代理"
         ],
         "answer": "The Account Reconciliation agent"
       },
       {
         "box_id": 2,
         "title_en": "Reduce how long it takes to review overdue invoices and payment history:",
-        "title_ja": "Reduce how long it takes to review overdue invoices and payment history:",
+        "title_ja": "减少审核逾期发票和付款历史记录所需的时间：",
         "options": [
           "Analyze demand plans with Copilot",
           "Collections coordinator summary",
@@ -3565,10 +3565,10 @@
           "The Supplier Communication agent"
         ],
         "options_ja": [
-          "Analyze demand plans with Copilot",
-          "Collections coordinator summary",
-          "The Account Reconciliation agent",
-          "The Supplier Communication agent"
+          "与 Copilot 分析需求计划",
+          "收藏协调员摘要",
+          "账户调节代理",
+          "供应商沟通代理"
         ],
         "answer": "Collections coordinator summary"
       }
@@ -4849,32 +4849,32 @@
       {
         "box_id": 1,
         "title_en": "ROI category:",
-        "title_ja": "ROI category:",
+        "title_ja": "投资回报率类别：",
         "options": [
           "Financial",
           "Strategic",
           "Time-based"
         ],
         "options_ja": [
-          "Financial",
-          "Strategic",
-          "Time-based"
+          "金融的",
+          "战略",
+          "基于时间"
         ],
         "answer": "Time-based"
       },
       {
         "box_id": 2,
         "title_en": "TCO cost driver:",
-        "title_ja": "TCO cost driver:",
+        "title_ja": "TCO 成本驱动因素：",
         "options": [
           "Data quality and preparation",
           "Infrastructure",
           "Ongoing operations"
         ],
         "options_ja": [
-          "Data quality and preparation",
-          "Infrastructure",
-          "Ongoing operations"
+          "数据质量和准备",
+          "基础设施",
+          "持续经营"
         ],
         "answer": "Ongoing operations"
       }
@@ -5227,7 +5227,7 @@
       {
         "box_id": 1,
         "title_en": "For AI agent creation:",
-        "title_ja": "For AI agent creation:",
+        "title_ja": "对于 AI 代理创建：",
         "options": [
           "Microsoft Foundry",
           "Dynamics 365 Sales",
@@ -5235,17 +5235,17 @@
           "the Power Platform admin center"
         ],
         "options_ja": [
-          "Microsoft Foundry",
-          "Dynamics 365 Sales",
-          "Microsoft Copilot Studio",
-          "the Power Platform admin center"
+          "微软代工厂",
+          "Dynamics 365 销售",
+          "微软副驾驶工作室",
+          "Power Platform 管理中心"
         ],
         "answer": "Microsoft Copilot Studio"
       },
       {
         "box_id": 2,
         "title_en": "For unexpected AI agent actions:",
-        "title_ja": "For unexpected AI agent actions:",
+        "title_ja": "对于意外的 AI 代理操作：",
         "options": [
           "a custom connector",
           "an event trigger",
@@ -5253,10 +5253,10 @@
           "a REST API"
         ],
         "options_ja": [
-          "a custom connector",
-          "an event trigger",
-          "a Fallback topic",
-          "a REST API"
+          "定制连接器",
+          "事件触发器",
+          "后备主题",
+          "一个 REST API"
         ],
         "answer": "a Fallback topic"
       }
@@ -5672,7 +5672,7 @@
       {
         "box_id": 1,
         "title_en": "Provide AI-driven insights from customer orders:",
-        "title_ja": "Provide AI-driven insights from customer orders:",
+        "title_ja": "从客户订单中提供人工智能驱动的见解：",
         "options": [
           "AI Summaries with Copilot",
           "Generative insights for Demand planning",
@@ -5680,17 +5680,17 @@
           "Workload insights with Copilot"
         ],
         "options_ja": [
-          "AI Summaries with Copilot",
-          "Generative insights for Demand planning",
-          "The Customer credit and collections workspace",
-          "Workload insights with Copilot"
+          "副驾驶的人工智能总结",
+          "需求规划的生成洞察",
+          "客户信用和收款工作区",
+          "通过 Copilot 洞察工作负载"
         ],
         "answer": "AI Summaries with Copilot"
       },
       {
         "box_id": 2,
         "title_en": "Anticipate future product needs:",
-        "title_ja": "Anticipate future product needs:",
+        "title_ja": "预测未来的产品需求：",
         "options": [
           "Generative insights for Demand planning",
           "Microsoft Power BI",
@@ -5698,10 +5698,10 @@
           "The Supplier Communications Agent"
         ],
         "options_ja": [
-          "Generative insights for Demand planning",
-          "Microsoft Power BI",
-          "Product information management",
-          "The Supplier Communications Agent"
+          "需求规划的生成洞察",
+          "微软Power BI",
+          "产品信息管理",
+          "供应商通讯代理"
         ],
         "answer": "Generative insights for Demand planning"
       }
@@ -5798,7 +5798,7 @@
       {
         "box_id": 1,
         "title_en": "Enable the agent to answer questions about company policies:",
-        "title_ja": "Enable the agent to answer questions about company policies:",
+        "title_ja": "使代理能够回答有关公司政策的问题：",
         "options": [
           "Build a custom model in Microsoft Foundry.",
           "From Copilot Studio, add SharePoint as a knowledge source.",
@@ -5806,17 +5806,17 @@
           "Use AI Builder to process and feed SharePoint content."
         ],
         "options_ja": [
-          "Build a custom model in Microsoft Foundry.",
-          "From Copilot Studio, add SharePoint as a knowledge source.",
-          "Import the PDFs into Microsoft Dataverse.",
-          "Use AI Builder to process and feed SharePoint content."
+          "在 Microsoft Foundry 中构建自定义模型。",
+          "从 Copilot Studio 中，添加 SharePoint 作为知识源。",
+          "将 PDF 导入 Microsoft Dataverse。",
+          "使用 AI Builder 处理和提供 SharePoint 内容。"
         ],
         "answer": "From Copilot Studio, add SharePoint as a knowledge source."
       },
       {
         "box_id": 2,
         "title_en": "Identify which departments and policies are connected:",
-        "title_ja": "Identify which departments and policies are connected:",
+        "title_ja": "确定哪些部门和政策相关：",
         "options": [
           "Apply Microsoft Purview sensitivity labels.",
           "Create a Microsoft Dataverse table for the departments.",
@@ -5824,10 +5824,10 @@
           "Upgrade to SharePoint Premium."
         ],
         "options_ja": [
-          "Apply Microsoft Purview sensitivity labels.",
-          "Create a Microsoft Dataverse table for the departments.",
-          "From Copilot Studio, configure the SharePoint tool.",
-          "Upgrade to SharePoint Premium."
+          "应用 Microsoft Purview 敏感度标签。",
+          "为部门创建 Microsoft Dataverse 表。",
+          "在 Copilot Studio 中，配置 SharePoint 工具。",
+          "升级到 SharePoint 高级版。"
         ],
         "answer": "From Copilot Studio, configure the SharePoint tool."
       }
@@ -5901,35 +5901,35 @@
     "drag_actions": [
       {
         "text_en": "A deep reasoning model",
-        "text_ja": "A deep reasoning model"
+        "text_ja": "深度推理模型"
       },
       {
         "text_en": "Azure Language in Foundry Tools",
-        "text_ja": "Azure Language in Foundry Tools"
+        "text_ja": "Foundry 工具中的 Azure 语言"
       },
       {
         "text_en": "Azure AI Speech",
-        "text_ja": "Azure AI Speech"
+        "text_ja": "Azure 人工智能语音"
       },
       {
         "text_en": "Copilot Studio voice features",
-        "text_ja": "Copilot Studio voice features"
+        "text_ja": "Copilot Studio 语音功能"
       },
       {
         "text_en": "Speech Synthesis Markup Language (SSML)",
-        "text_ja": "Speech Synthesis Markup Language (SSML)"
+        "text_ja": "语音合成标记语言 (SSML)"
       }
     ],
     "drag_slots": [
       {
         "index": 1,
         "label_en": "Supports interactive speech responses:",
-        "label_ja": "Supports interactive speech responses:"
+        "label_ja": "支持交互式语音响应："
       },
       {
         "index": 2,
         "label_en": "Optimizes decision-making and response accuracy.",
-        "label_ja": "Optimizes decision-making and response accuracy."
+        "label_ja": "优化决策和响应准确性。"
       }
     ]
   },
@@ -6308,32 +6308,32 @@
       {
         "box_id": 1,
         "title_en": "Custom knowledge sources:",
-        "title_ja": "Custom knowledge sources:",
+        "title_ja": "定制知识来源：",
         "options": [
           "Must be uploaded to the agent",
           "Must be excluded from the agent",
           "Are not supported"
         ],
         "options_ja": [
-          "Must be uploaded to the agent",
-          "Must be excluded from the agent",
-          "Are not supported"
+          "必须上传给代理",
+          "必须排除在代理人之外",
+          "不支持"
         ],
         "answer": "Must be uploaded to the agent"
       },
       {
         "box_id": 2,
         "title_en": "AI general knowledge:",
-        "title_ja": "AI general knowledge:",
+        "title_ja": "AI常识：",
         "options": [
           "Must be enabled for the agent",
           "Must be disabled for the agent",
           "Is not supported"
         ],
         "options_ja": [
-          "Must be enabled for the agent",
-          "Must be disabled for the agent",
-          "Is not supported"
+          "必须为代理启用",
+          "必须为代理禁用",
+          "不支持"
         ],
         "answer": "Must be enabled for the agent"
       }
@@ -6428,32 +6428,32 @@
       {
         "box_id": 1,
         "title_en": "Define rules and constraints:",
-        "title_ja": "Define rules and constraints:",
+        "title_ja": "定义规则和约束：",
         "options": [
           "Agent flows",
           "Conversation topics",
           "Microsoft Power Automate cloud flow"
         ],
         "options_ja": [
-          "Agent flows",
-          "Conversation topics",
-          "Microsoft Power Automate cloud flow"
+          "代理流程",
+          "对话主题",
+          "Microsoft Power 自动化云流程"
         ],
         "answer": "Conversation topics"
       },
       {
         "box_id": 2,
         "title_en": "Automate a backend process:",
-        "title_ja": "Automate a backend process:",
+        "title_ja": "自动化后端流程：",
         "options": [
           "Conversation topics",
           "Microsoft Power Automate cloud flow",
           "Microsoft Power Pages"
         ],
         "options_ja": [
-          "Conversation topics",
-          "Microsoft Power Automate cloud flow",
-          "Microsoft Power Pages"
+          "对话主题",
+          "Microsoft Power 自动化云流程",
+          "微软Power Pages"
         ],
         "answer": "Microsoft Power Automate cloud flow"
       }
@@ -7084,35 +7084,35 @@
     "drag_actions": [
       {
         "text_en": "A tool (connector)",
-        "text_ja": "A tool (connector)"
+        "text_ja": "工具（连接器）"
       },
       {
         "text_en": "A trigger phrase",
-        "text_ja": "A trigger phrase"
+        "text_ja": "触发短语"
       },
       {
         "text_en": "The Fallback topic",
-        "text_ja": "The Fallback topic"
+        "text_ja": "后备主题"
       },
       {
         "text_en": "A skill",
-        "text_ja": "A skill"
+        "text_ja": "一项技能"
       },
       {
         "text_en": "The Escalate topic",
-        "text_ja": "The Escalate topic"
+        "text_ja": "升级主题"
       }
     ],
     "drag_slots": [
       {
         "index": 1,
         "label_en": "Respond with a default help message when the user input is unclear:",
-        "label_ja": "Respond with a default help message when the user input is unclear:"
+        "label_ja": "当用户输入不清楚时，使用默认帮助消息进行响应："
       },
       {
         "index": 2,
         "label_en": "Initiate external processes when requested:",
-        "label_ja": "Initiate external processes when requested:"
+        "label_ja": "根据请求启动外部流程："
       }
     ]
   },
@@ -7810,7 +7810,7 @@
       {
         "box_id": 1,
         "title_en": "To expose the data to the agent, create:",
-        "title_ja": "To expose the data to the agent, create:",
+        "title_ja": "要将数据公开给代理，请创建：",
         "options": [
           "an Azure AI Bot Service channel",
           "a custom connector",
@@ -7818,17 +7818,17 @@
           "the Semantic Kernel"
         ],
         "options_ja": [
-          "an Azure AI Bot Service channel",
-          "a custom connector",
-          "a custom OData entity",
-          "the Semantic Kernel"
+          "Azure AI Bot 服务通道",
+          "定制连接器",
+          "自定义 OData 实体",
+          "语义内核"
         ],
         "answer": "a custom connector"
       },
       {
         "box_id": 2,
         "title_en": "Add to the agent:",
-        "title_ja": "Add to the agent:",
+        "title_ja": "添加到代理：",
         "options": [
           "an event trigger",
           "the MCP server",
@@ -7836,10 +7836,10 @@
           "a tool"
         ],
         "options_ja": [
-          "an event trigger",
-          "the MCP server",
-          "a REST API",
-          "a tool"
+          "事件触发器",
+          "MCP服务器",
+          "一个 REST API",
+          "一个工具"
         ],
         "answer": "a tool"
       }
@@ -8009,42 +8009,42 @@
       {
         "box_id": 1,
         "title_en": "Publishing the agent to Microsoft 365 Copilot meets the usage requirements for the specialists.",
-        "title_ja": "将 Agent 发布到 Microsoft 365 Copilot 满足专家的使用要求。",
+        "title_ja": "将代理发布到 Microsoft 365 Copilot 可以满足专家的使用要求。",
         "options": [
           "Yes",
           "No"
         ],
         "options_ja": [
-          "Yes",
-          "No"
+          "是的",
+          "不"
         ],
         "answer": "No"
       },
       {
         "box_id": 2,
         "title_en": "Using managed packages across separate environments and sending only selected non-sensitive fields to the agent meet the documented deployment and security requirements.",
-        "title_ja": "在不同环境间使用托管包，并仅向 Agent 发送所选的非敏感字段，满足文档化的部署和安全要求。",
+        "title_ja": "跨不同环境使用托管包并仅将选定的非敏感字段发送给代理可以满足记录的部署和安全要求。",
         "options": [
           "Yes",
           "No"
         ],
         "options_ja": [
-          "Yes",
-          "No"
+          "是的",
+          "不"
         ],
         "answer": "Yes"
       },
       {
         "box_id": 3,
         "title_en": "Configuring the PCF control to write the agent recommendation directly to the approval fields when the asynchronous response is received meets the accountability requirements.",
-        "title_ja": "配置 PCF 控件在收到异步响应时直接将 Agent 建议写入审批字段，满足问责制要求。",
+        "title_ja": "配置 PCF 控件，以便在收到异步响应满足责任要求时将代理建议直接写入审批字段。",
         "options": [
           "Yes",
           "No"
         ],
         "options_ja": [
-          "Yes",
-          "No"
+          "是的",
+          "不"
         ],
         "answer": "No"
       }
@@ -8103,7 +8103,7 @@
       {
         "box_id": 1,
         "title_en": "To route each customer request:",
-        "title_ja": "To route each customer request:",
+        "title_ja": "路由每个客户请求：",
         "options": [
           "A topic that uses trigger phrases",
           "Generative orchestration with connected agents",
@@ -8111,17 +8111,17 @@
           "A Microsoft Power Automate desktop flow"
         ],
         "options_ja": [
-          "A topic that uses trigger phrases",
-          "Generative orchestration with connected agents",
-          "An adaptive card",
-          "A Microsoft Power Automate desktop flow"
+          "使用触发短语的主题",
+          "与连接的代理进行生成编排",
+          "自适应卡",
+          "Microsoft Power Automate 桌面流程"
         ],
         "answer": "Generative orchestration with connected agents"
       },
       {
         "box_id": 2,
         "title_en": "For the nightly data reconciliation:",
-        "title_ja": "For the nightly data reconciliation:",
+        "title_ja": "对于夜间数据核对：",
         "options": [
           "A topic that uses a Question node",
           "A generative answers node",
@@ -8129,10 +8129,10 @@
           "An adaptive card"
         ],
         "options_ja": [
-          "A topic that uses a Question node",
-          "A generative answers node",
-          "An autonomous agent that uses a scheduled trigger",
-          "An adaptive card"
+          "使用问题节点的主题",
+          "生成答案节点",
+          "使用预定触发器的自主代理",
+          "自适应卡"
         ],
         "answer": "An autonomous agent that uses a scheduled trigger"
       }
@@ -8616,7 +8616,7 @@
       {
         "box_id": 1,
         "title_en": "Tool:",
-        "title_ja": "Tool:",
+        "title_ja": "工具：",
         "options": [
           "Microsoft Foundry",
           "Azure Resource Monitor (ARM)",
@@ -8624,17 +8624,17 @@
           "Microsoft Copilot Studio"
         ],
         "options_ja": [
-          "Microsoft Foundry",
-          "Azure Resource Monitor (ARM)",
-          "Dynamics 365 Sales",
-          "Microsoft Copilot Studio"
+          "微软代工厂",
+          "Azure 资源监视器 (ARM)",
+          "Dynamics 365 销售",
+          "微软副驾驶工作室"
         ],
         "answer": "Microsoft Foundry"
       },
       {
         "box_id": 2,
         "title_en": "Data required for the tool:",
-        "title_ja": "Data required for the tool:",
+        "title_ja": "该工具所需的数据：",
         "options": [
           "the cumulative time spent on the task over the past year",
           "the current cost to complete the tasks per instance",
@@ -8642,10 +8642,10 @@
           "the current cost of the Dynamics 365 Sales licenses"
         ],
         "options_ja": [
-          "the cumulative time spent on the task over the past year",
-          "the current cost to complete the tasks per instance",
-          "the current time to complete the task today per instance",
-          "the current cost of the Dynamics 365 Sales licenses"
+          "过去一年在该任务上花费的累计时间",
+          "每个实例完成任务的当前成本",
+          "每个实例今天完成任务的当前时间",
+          "Dynamics 365 Sales 许可证的当前成本"
         ],
         "answer": "the current time to complete the task today per instance"
       }
@@ -9541,32 +9541,32 @@
       {
         "box_id": 1,
         "title_en": "Copilot Studio:",
-        "title_ja": "Copilot Studio:",
+        "title_ja": "副驾驶工作室：",
         "options": [
           "Export from the source code repository and import to the target environment.",
           "Use a Bicep file.",
           "Use a Microsoft Power Platform deployment pipeline."
         ],
         "options_ja": [
-          "Export from the source code repository and import to the target environment.",
-          "Use a Bicep file.",
-          "Use a Microsoft Power Platform deployment pipeline."
+          "从源代码存储库导出并导入到目标环境。",
+          "使用二头肌锉刀。",
+          "使用 Microsoft Power Platform 部署管道。"
         ],
         "answer": "Export from the source code repository and import to the target environment."
       },
       {
         "box_id": 2,
         "title_en": "Microsoft Foundry:",
-        "title_ja": "Microsoft Foundry:",
+        "title_ja": "微软代工厂：",
         "options": [
           "Use a Bicep file.",
           "Use a Microsoft Power Platform deployment pipeline.",
           "Use an Azure DevOps pipeline."
         ],
         "options_ja": [
-          "Use a Bicep file.",
-          "Use a Microsoft Power Platform deployment pipeline.",
-          "Use an Azure DevOps pipeline."
+          "使用二头肌锉刀。",
+          "使用 Microsoft Power Platform 部署管道。",
+          "使用 Azure DevOps 管道。"
         ],
         "answer": "Use a Bicep file."
       }
@@ -9668,32 +9668,32 @@
       {
         "box_id": 1,
         "title_en": "Provides effective and relevant responses:",
-        "title_ja": "Provides effective and relevant responses:",
+        "title_ja": "提供有效且相关的回应：",
         "options": [
           "Generated answer rate and quality",
           "Reactions",
           "Tool use"
         ],
         "options_ja": [
-          "Generated answer rate and quality",
-          "Reactions",
-          "Tool use"
+          "生成的答案率和质量",
+          "反应",
+          "工具使用"
         ],
         "answer": "Generated answer rate and quality"
       },
       {
         "box_id": 2,
         "title_en": "Provides conversational outcomes:",
-        "title_ja": "Provides conversational outcomes:",
+        "title_ja": "提供对话结果：",
         "options": [
           "Satisfaction",
           "Tool use",
           "Topics by outcome"
         ],
         "options_ja": [
-          "Satisfaction",
-          "Tool use",
-          "Topics by outcome"
+          "满意",
+          "工具使用",
+          "按结果划分的主题"
         ],
         "answer": "Satisfaction"
       }
@@ -9885,32 +9885,32 @@
       {
         "box_id": 1,
         "title_en": "Test scenario:",
-        "title_ja": "Test scenario:",
+        "title_ja": "测试场景：",
         "options": [
           "In each app, test isolated tasks without using workflows.",
           "Run task-based scenarios that involve both apps.",
           "Test visual consistency across both apps."
         ],
         "options_ja": [
-          "In each app, test isolated tasks without using workflows.",
-          "Run task-based scenarios that involve both apps.",
-          "Test visual consistency across both apps."
+          "在每个应用程序中，无需使用工作流程即可测试独立的任务。",
+          "运行涉及这两个应用程序的基于任务的场景。",
+          "测试两个应用程序的视觉一致性。"
         ],
         "answer": "Run task-based scenarios that involve both apps."
       },
       {
         "box_id": 2,
         "title_en": "Metric:",
-        "title_ja": "Metric:",
+        "title_ja": "指标：",
         "options": [
           "Measure the initial prompt response time for each app.",
           "Track the average click rate across both apps.",
           "Track the successful completion of cross-app tasks."
         ],
         "options_ja": [
-          "Measure the initial prompt response time for each app.",
-          "Track the average click rate across both apps.",
-          "Track the successful completion of cross-app tasks."
+          "测量每个应用程序的初始提示响应时间。",
+          "跟踪两个应用程序的平均点击率。",
+          "跟踪跨应用程序任务的成功完成情况。"
         ],
         "answer": "Track the successful completion of cross-app tasks."
       }
@@ -10139,36 +10139,36 @@
     "drag_actions": [
       {
         "text_en": "Application Insights",
-        "text_ja": "Application Insights"
+        "text_ja": "应用洞察"
       },
       {
         "text_en": "Copilot Studio",
-        "text_ja": "Copilot Studio"
+        "text_ja": "副驾驶工作室"
       },
       {
         "text_en": "Log Analytics",
-        "text_ja": "Log Analytics"
+        "text_ja": "日志分析"
       },
       {
         "text_en": "Microsoft Power Apps",
-        "text_ja": "Microsoft Power Apps"
+        "text_ja": "微软Power应用程序"
       }
     ],
     "drag_slots": [
       {
         "index": 1,
         "label_en": "Monitor the agent's telemetry in NRT:",
-        "label_ja": "Monitor the agent's telemetry in NRT:"
+        "label_ja": "在 NRT 中监控代理的遥测："
       },
       {
         "index": 2,
         "label_en": "Download transcripts of full conversations:",
-        "label_ja": "Download transcripts of full conversations:"
+        "label_ja": "下载完整对话的文字记录："
       },
       {
         "index": 3,
         "label_en": "Monitor the agent's usage and performance:",
-        "label_ja": "Monitor the agent's usage and performance:"
+        "label_ja": "监控代理的使用情况和性能："
       }
     ]
   },
@@ -10231,32 +10231,32 @@
       {
         "box_id": 1,
         "title_en": "Validate the most recent changes to the agent before release:",
-        "title_ja": "Validate the most recent changes to the agent before release:",
+        "title_ja": "在发布之前验证对代理的最新更改：",
         "options": [
           "Publish the agent to a channel and test the agent on live users",
           "Run tests against the latest unpublished version of the agent.",
           "Run tests against the production version of the agent"
         ],
         "options_ja": [
-          "Publish the agent to a channel and test the agent on live users",
-          "Run tests against the latest unpublished version of the agent.",
-          "Run tests against the production version of the agent"
+          "将代理发布到频道并在实时用户上测试代理",
+          "针对代理的最新未发布版本运行测试。",
+          "针对代理的生产版本运行测试"
         ],
         "answer": "Run tests against the latest unpublished version of the agent."
       },
       {
         "box_id": 2,
         "title_en": "Validate the flow as part of the agent's orchestration:",
-        "title_ja": "Validate the flow as part of the agent's orchestration:",
+        "title_ja": "验证流程作为代理编排的一部分：",
         "options": [
           "Add the flow to the agent as a tool.",
           "Add the flow to a canvas app.",
           "Use the Power Automate for desktop console."
         ],
         "options_ja": [
-          "Add the flow to the agent as a tool.",
-          "Add the flow to a canvas app.",
-          "Use the Power Automate for desktop console."
+          "将流作为工具添加到代理中。",
+          "将流程添加到画布应用程序。",
+          "使用适用于桌面控制台的 Power Automate。"
         ],
         "answer": "Use the Power Automate for desktop console."
       }
@@ -10615,7 +10615,7 @@
       {
         "box_id": 1,
         "title_en": "Enforces the deployment of the resources to only approved regions:",
-        "title_ja": "Enforces the deployment of the resources to only approved regions:",
+        "title_ja": "强制将资源仅部署到批准的区域：",
         "options": [
           "Azure Monitor",
           "Azure Policy",
@@ -10624,18 +10624,18 @@
           "Microsoft Sentinel"
         ],
         "options_ja": [
-          "Azure Monitor",
-          "Azure Policy",
-          "Microsoft Defender for Cloud",
-          "Microsoft Purview",
-          "Microsoft Sentinel"
+          "Azure 监视器",
+          "Azure 政策",
+          "Microsoft Defender 云版",
+          "微软权限",
+          "微软哨兵"
         ],
         "answer": "Azure Policy"
       },
       {
         "box_id": 2,
         "title_en": "Provides continuous compliance verification of the resources:",
-        "title_ja": "Provides continuous compliance verification of the resources:",
+        "title_ja": "提供资源的持续合规性验证：",
         "options": [
           "Azure Monitor",
           "Azure Policy",
@@ -10644,11 +10644,11 @@
           "Microsoft Sentinel"
         ],
         "options_ja": [
-          "Azure Monitor",
-          "Azure Policy",
-          "Microsoft Defender for Cloud",
-          "Microsoft Purview",
-          "Microsoft Sentinel"
+          "Azure 监视器",
+          "Azure 政策",
+          "Microsoft Defender 云版",
+          "微软权限",
+          "微软哨兵"
         ],
         "answer": "Microsoft Purview"
       }
@@ -10854,7 +10854,7 @@
       {
         "box_id": 1,
         "title_en": "Restricts access to the grounding data:",
-        "title_ja": "Restricts access to the grounding data:",
+        "title_ja": "限制对接地数据的访问：",
         "options": [
           "Azure AI Content Safety",
           "Azure Monitor alerts",
@@ -10862,17 +10862,17 @@
           "Microsoft Purview access policies"
         ],
         "options_ja": [
-          "Azure AI Content Safety",
-          "Azure Monitor alerts",
-          "Azure Policy compliance rules",
-          "Microsoft Purview access policies"
+          "Azure AI 内容安全",
+          "Azure 监视器警报",
+          "Azure 策略合规性规则",
+          "Microsoft Purview 访问策略"
         ],
         "answer": "Microsoft Purview access policies"
       },
       {
         "box_id": 2,
         "title_en": "Restricts model fine-tuning:",
-        "title_ja": "Restricts model fine-tuning:",
+        "title_ja": "限制模型微调：",
         "options": [
           "Azure Policy compliance rules",
           "Azure Resource Manager (ARM) resource locks",
@@ -10880,10 +10880,10 @@
           "Role-based access control (RBAC) in Microsoft Foundry"
         ],
         "options_ja": [
-          "Azure Policy compliance rules",
-          "Azure Resource Manager (ARM) resource locks",
-          "Microsoft Entra Conditional Access",
-          "Role-based access control (RBAC) in Microsoft Foundry"
+          "Azure 策略合规性规则",
+          "Azure 资源管理器 (ARM) 资源锁",
+          "Microsoft Entra 条件访问",
+          "Microsoft Foundry 中基于角色的访问控制 (RBAC)"
         ],
         "answer": "Role-based access control (RBAC) in Microsoft Foundry"
       }
@@ -10957,31 +10957,31 @@
     "drag_actions": [
       {
         "text_en": "Conversation outcomes",
-        "text_ja": "Conversation outcomes"
+        "text_ja": "谈话结果"
       },
       {
         "text_en": "Generated answer rate and quality",
-        "text_ja": "Generated answer rate and quality"
+        "text_ja": "生成的答案率和质量"
       },
       {
         "text_en": "Reactions",
-        "text_ja": "Reactions"
+        "text_ja": "反应"
       },
       {
         "text_en": "Survey results",
-        "text_ja": "Survey results"
+        "text_ja": "调查结果"
       }
     ],
     "drag_slots": [
       {
         "index": 1,
         "label_en": "The number of unanswered questions:",
-        "label_ja": "The number of unanswered questions:"
+        "label_ja": "未回答问题的数量："
       },
       {
         "index": 2,
         "label_en": "The number of abandoned sessions:",
-        "label_ja": "The number of abandoned sessions:"
+        "label_ja": "放弃的会话数："
       }
     ]
   },
@@ -11438,7 +11438,7 @@
       {
         "box_id": 1,
         "title_en": "Include in the deployment package solution:",
-        "title_ja": "Include in the deployment package solution:",
+        "title_ja": "包含在部署包解决方案中：",
         "options": [
           "Agent1 only",
           "The data sources only",
@@ -11447,18 +11447,18 @@
           "Agent1, the data sources, and the data source connections"
         ],
         "options_ja": [
-          "Agent1 only",
-          "The data sources only",
-          "Agent1 and the data source connections",
-          "Agent1 and references to the data sources",
-          "Agent1, the data sources, and the data source connections"
+          "仅限代理 1",
+          "仅数据来源",
+          "Agent1 和数据源连接",
+          "Agent1 和对数据源的引用",
+          "Agent1、数据源和数据源连接"
         ],
         "answer": "Agent1 and references to the data sources"
       },
       {
         "box_id": 2,
         "title_en": "Reconfigure after the deployment:",
-        "title_ja": "Reconfigure after the deployment:",
+        "title_ja": "部署后重新配置：",
         "options": [
           "The Dataverse connection only",
           "The Azure AI Search connection only",
@@ -11467,11 +11467,11 @@
           "The environment variables"
         ],
         "options_ja": [
-          "The Dataverse connection only",
-          "The Azure AI Search connection only",
-          "The Dataverse and Azure AI Search connections",
-          "The Agent1 configuration",
-          "The environment variables"
+          "仅 Dataverse 连接",
+          "仅限 Azure AI 搜索连接",
+          "Dataverse 和 Azure AI 搜索连接",
+          "Agent1配置",
+          "环境变量"
         ],
         "answer": "The environment variables"
       }
@@ -11707,7 +11707,7 @@
       {
         "box_id": 1,
         "title_en": "The percentage of engaged sessions that are escalated to a representative:",
-        "title_ja": "The percentage of engaged sessions that are escalated to a representative:",
+        "title_ja": "升级为代表的参与会话的百分比：",
         "options": [
           "Answer quality",
           "Customer Satisfaction (CSAT) score",
@@ -11715,26 +11715,26 @@
           "Escalation rate"
         ],
         "options_ja": [
-          "Answer quality",
-          "Customer Satisfaction (CSAT) score",
-          "Engagement rate",
-          "Escalation rate"
+          "回答质量",
+          "客户满意度 (CSAT) 分数",
+          "参与率",
+          "升级率"
         ],
         "answer": "Escalation rate"
       },
       {
         "box_id": 2,
         "title_en": "The number of agent queries that cause a knowledge source error:",
-        "title_ja": "The number of agent queries that cause a knowledge source error:",
+        "title_ja": "导致知识源错误的代理查询数量：",
         "options": [
           "Answer quality",
           "Engagement rate",
           "Escalation rate"
         ],
         "options_ja": [
-          "Answer quality",
-          "Engagement rate",
-          "Escalation rate"
+          "回答质量",
+          "参与率",
+          "升级率"
         ],
         "answer": "Answer quality"
       }
@@ -12061,35 +12061,35 @@
     "drag_actions": [
       {
         "text_en": "Azure Policy",
-        "text_ja": "Azure Policy"
+        "text_ja": "Azure 政策"
       },
       {
         "text_en": "Microsoft Defender",
-        "text_ja": "Microsoft Defender"
+        "text_ja": "微软卫士"
       },
       {
         "text_en": "Azure Monitor",
-        "text_ja": "Azure Monitor"
+        "text_ja": "Azure 监视器"
       },
       {
         "text_en": "Azure Stream Analytics",
-        "text_ja": "Azure Stream Analytics"
+        "text_ja": "Azure 流分析"
       },
       {
         "text_en": "Microsoft Purview",
-        "text_ja": "Microsoft Purview"
+        "text_ja": "微软权限"
       }
     ],
     "drag_slots": [
       {
         "index": 1,
         "label_en": "Monitors AI app and agents for compliance:",
-        "label_ja": "Monitors AI app and agents for compliance:"
+        "label_ja": "监控 AI 应用程序和代理的合规性："
       },
       {
         "index": 2,
         "label_en": "Monitors performance metrics and operational health:",
-        "label_ja": "Monitors performance metrics and operational health:"
+        "label_ja": "监控性能指标和运行状况："
       }
     ]
   },
@@ -12683,31 +12683,31 @@
     "drag_actions": [
       {
         "text_en": "Azure Blob Storage",
-        "text_ja": "Azure Blob Storage"
+        "text_ja": "Azure Blob 存储"
       },
       {
         "text_en": "Azure Resource Graph Explorer",
-        "text_ja": "Azure Resource Graph Explorer"
+        "text_ja": "Azure 资源图浏览器"
       },
       {
         "text_en": "Copilot Studio",
-        "text_ja": "Copilot Studio"
+        "text_ja": "副驾驶工作室"
       },
       {
         "text_en": "Microsoft Purview",
-        "text_ja": "Microsoft Purview"
+        "text_ja": "微软权限"
       }
     ],
     "drag_slots": [
       {
         "index": 1,
         "label_en": "CISO:",
-        "label_ja": "CISO:"
+        "label_ja": "首席信息安全官："
       },
       {
         "index": 2,
         "label_en": "CIO:",
-        "label_ja": "CIO:"
+        "label_ja": "首席信息官："
       }
     ]
   },
@@ -12857,31 +12857,31 @@
     "drag_actions": [
       {
         "text_en": "Effectiveness",
-        "text_ja": "Effectiveness"
+        "text_ja": "效力"
       },
       {
         "text_en": "Tool use",
-        "text_ja": "Tool use"
+        "text_ja": "工具使用"
       },
       {
         "text_en": "Satisfaction",
-        "text_ja": "Satisfaction"
+        "text_ja": "满意"
       },
       {
         "text_en": "Use",
-        "text_ja": "Use"
+        "text_ja": "使用"
       }
     ],
     "drag_slots": [
       {
         "index": 1,
         "label_en": "CFO concerns about Copilot Studio credit usage:",
-        "label_ja": "CFO concerns about Copilot Studio credit usage:"
+        "label_ja": "CFO 对 Copilot Studio 积分使用情况的担忧："
       },
       {
         "index": 2,
         "label_en": "CTO concerns about poor feedback on AI agent responses:",
-        "label_ja": "CTO concerns about poor feedback on AI agent responses:"
+        "label_ja": "CTO 对 AI 代理响应反馈不佳表示担忧："
       }
     ]
   },

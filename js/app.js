@@ -427,9 +427,9 @@ class MB500App {
       `;
     }
 
-    // Split question_ja at 【設問】
+    // Split question_ja at 【設問】 or 【设问】
     const jaFull = q.question_ja || '';
-    const jaIdx = jaFull.indexOf('【設問】');
+    const jaIdx = jaFull.indexOf('【設問】') >= 0 ? jaFull.indexOf('【設問】') : jaFull.indexOf('【设问】');
     const jaBody = jaIdx >= 0 ? jaFull.slice(0, jaIdx).trim() : jaFull;
     const jaPrompt = jaIdx >= 0 ? jaFull.slice(jaIdx).trim() : '';
 
