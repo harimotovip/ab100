@@ -1,5 +1,5 @@
-// Service Worker for AB-100 Offline Quiz Tool - v3 (Chinese+English bilingual questions & options)
-const CACHE_NAME = 'ab100-cache-v3';
+// Service Worker for AB-100 Offline Quiz Tool - v4 (Remove placeholder Action A-D on image drag_drop & hotspot)
+const CACHE_NAME = 'ab100-cache-v4';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',

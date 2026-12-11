@@ -395,7 +395,7 @@ class MB500App {
     `;
 
     // Wire drag & drop if applicable
-    if (q.type === 'drag_drop') {
+    if (q.type === 'drag_drop' && q.drag_actions && q.drag_actions.length > 0) {
       const containerEl = document.getElementById('interactive-container');
       window.appInteractions.setupDragAndDrop(containerEl, q);
     }
@@ -526,6 +526,13 @@ class MB500App {
   }
 
   renderDragDropHtml(q) {
+    if ((!q.drag_actions || q.drag_actions.length === 0) && (!q.drag_slots || q.drag_slots.length === 0)) {
+      return `
+        <div class="drag-instructions">
+          🖼️ 本题为原卷图解拖拽题，请先对照上方原题截图思考匹配顺序，再点击下方 <strong>「👁️ 查看正解与深度解析」</strong> 查看标准答案截图。
+        </div>
+      `;
+    }
     let actions = [];
     if (q.drag_actions && q.drag_actions.length > 0) {
       actions = q.drag_actions;
@@ -590,7 +597,13 @@ class MB500App {
   }
 
   renderHotspotHtml(q) {
-    if (!q.hotspot_boxes || q.hotspot_boxes.length === 0) return '';
+    if (!q.hotspot_boxes || q.hotspot_boxes.length === 0) {
+      return `
+        <div class="drag-instructions">
+          🖼️ 本题为原卷图解下拉题，请先对照上方原题截图思考选项，再点击下方 <strong>「👁️ 查看正解与深度解析」</strong> 查看标准答案截图。
+        </div>
+      `;
+    }
     return `
       <div class="hotspot-answer-table-card">
         <div class="table-header-bar">
@@ -1595,7 +1608,7 @@ class MB500App {
       </div>
     `;
 
-    if (q.type === 'drag_drop') {
+    if (q.type === 'drag_drop' && q.drag_actions && q.drag_actions.length > 0) {
       const containerEl = document.getElementById('exam-interactive-container');
       const savedPlacements = exam.userAnswers[exam.currentIndex]?.placements || {};
       window.appInteractions.setupDragAndDrop(containerEl, q, (placements) => {
