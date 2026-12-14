@@ -193,7 +193,7 @@
     "drag_actions": null,
     "drag_slots": null,
     "case_summary": {
-      "zh": "🎯 要问什么：为 Fabrikam 的「销售周期赋能（Sales Cycle Enablement）」AI Agent 选定应使用的框架（Hotspot）。\n📌 案例关键条件：\n• 对话式用户体验须遵循微软官方推荐规范。\n• 必须有合规检查清单（Checklist）确保符合微软部署最佳实践。\n• 答：Microsoft Power Platform Well-Architected Framework。",
+      "zh": "🎯 要问什么：为 Fabrikam 的「销售周期赋能（Sales Cycle Enablement）」AI Agent 选定应使用的框架（Hotspot）。\n📌 案例关键条件：\n• 对话式用户体验须遵循微软官方推荐规范。\n• 必须有合规检查清单（Checklist）确保符合微软部署最佳实践。",
       "ja": "🎯 設問の要点：Fabrikam の営業サイクル支援（Sales Cycle Enablement）AI エージェントに適用すべきフレームワークを選ぶ（Hotspot）。\n📌 ケース内の関連条件：\n• 会話型 UX は Microsoft の推奨事項に従う必要がある。\n• コンプライアンスおよび展開チェックリストを満たす必要がある。",
       "en": "🎯 Core Question: Which framework should you use to meet the AI agent requirements for sales cycle enablement?\n📌 Key Case Constraints:\n• Conversational user experience must follow Microsoft recommendations.\n• A designated checklist must ensure compliant Microsoft deployment recommendations."
     }

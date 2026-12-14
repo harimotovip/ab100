@@ -411,19 +411,13 @@ class MB500App {
     const cs = q.case_summary || {};
     let summaryHtml = '';
     if (this.language === 'en') {
-      summaryHtml = `
-        ${cs.zh ? `<div class="cs-summary-text">${this.escapeHtml(cs.zh)}</div>` : ''}
-        ${cs.en ? `<div class="cs-summary-sub">${this.escapeHtml(cs.en)}</div>` : ''}
-      `;
+      summaryHtml = `<div class="cs-summary-text">${this.escapeHtml(cs.en || cs.zh || '')}</div>`;
     } else if (this.language === 'ja') {
-      summaryHtml = `
-        <div class="cs-summary-text">${this.escapeHtml(cs.zh || cs.ja || '')}</div>
-        ${cs.ja ? `<div class="cs-summary-sub">${this.escapeHtml(cs.ja)}</div>` : ''}
-      `;
+      summaryHtml = `<div class="cs-summary-text">${this.escapeHtml(cs.zh || cs.en || '')}</div>`;
     } else {
       summaryHtml = `
         <div class="cs-summary-text">${this.escapeHtml(cs.zh || '')}</div>
-        ${cs.ja ? `<div class="cs-summary-sub">${this.escapeHtml(cs.ja)}</div>` : ''}
+        ${cs.en ? `<div class="cs-summary-sub">${this.escapeHtml(cs.en)}</div>` : ''}
       `;
     }
 
