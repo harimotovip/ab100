@@ -1,5 +1,5 @@
-// Service Worker for AB-100 Offline Quiz Tool - v8 (Fix desktop header wrap, Case Study zh+en summary, remove ID 1 spoiler)
-const CACHE_NAME = 'ab100-cache-v8';
+// Service Worker for AB-100 Offline Quiz Tool - v9 (Tablet/iPad responsive breakpoint <=1050px)
+const CACHE_NAME = 'ab100-cache-v9';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',

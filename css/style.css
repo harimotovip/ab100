@@ -1774,6 +1774,24 @@ body {
 /* ==========================================================================
    Responsive Breakpoints
    ========================================================================== */
+@media (max-width: 1050px) {
+  body {
+    padding-bottom: 65px;
+  }
+
+  .nav-desktop {
+    display: none; /* Use clean bottom nav on tablets / narrow windows */
+  }
+
+  .mobile-nav-bar {
+    display: flex;
+  }
+
+  .logo-sub {
+    display: none;
+  }
+}
+
 @media (max-width: 768px) {
   body {
     padding-bottom: 65px;
